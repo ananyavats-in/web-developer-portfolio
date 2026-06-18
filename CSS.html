@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Application Form</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        form {
+            background-color: rgb(176, 153, 171);
+            padding: 20px;
+            font-family: Arial;
+        }
+
+        fieldset {
+            background-color: #f5f5f5;
+        }
+
+        legend {
+            color: green;
+            font-size: 22px;
+        }
+
+        label {
+            color: rgb(156, 207, 134);
+            font-size: 18px;
+        }
+
+        input, textarea {
+            font-family: Arial;
+            font-size: 16px;
+        }
+
+        #name {
+            background-color: hsl(190, 68%, 75%);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Internship Application Form</h1>
+
+<form method="post">
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date">
+
+    </fieldset>
+
+
+    <fieldset>
+        <legend>Internship Details</legend>
+
+        <label>Choose Role:</label>
+        <br>
+
+        <input type="radio" id="web" name="role">
+        <label for="web">Web Developer</label>
+
+        <input type="radio" id="app" name="role">
+        <label for="app">App Developer</label>
+
+        <input type="radio" id="data" name="role">
+        <label for="data">Data Analyst</label>
+          
+        <br><br>
+
+
+        <label for="skill">Skill Level:</label>
+        <input type="range" id="skill" name="skill">
+
+        <br><br>
+
+
+        <label for="department">Preferred Department:</label>
+
+        <input list="departments" id="department">
+
+        <datalist id="departments">
+            <option value="IT">
+            <option value="Marketing">
+            <option value="Finance">
+            <option value="Design">
+        </datalist>
+
+
+        <br><br>
+
+
+        <label for="message">Why should we select you?</label>
+        <br>
+
+        <textarea id="message" rows="5" cols="30"></textarea>
+
+    </fieldset>
+
+
+    <br>
+
+    <button type="submit">Submit Application</button>
+     
+</form>
+
+</body>
+</html>
